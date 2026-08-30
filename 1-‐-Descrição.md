@@ -75,4 +75,4 @@ O desenvolvimento do MyLink+ será realizado com as seguintes tecnologias:
 
 ## Navegação
 
-← [Home](https:)
+← [Home](https://github.com/estudantegomes/mylinkplus/wiki)
