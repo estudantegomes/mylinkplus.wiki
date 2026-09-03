@@ -36,9 +36,9 @@ Dessa forma, espera-se melhorar a organização, produtividade e eficiência no 
 
 **RF07 — Geração de QR Code:** O sistema deverá permitir ao usuário gerar um QR Code correspondente a uma URL armazenada ou encurtada.
 
-**RF08 - Cadastro de Usuário:** O sistema deve permitir que novos usuários se cadastrem informando nome, e-mail e senha.
+**RF08 — Cadastro de Usuário:** O sistema deve permitir que novos usuários se cadastrem informando nome, e-mail e senha.
 
-**RF09 - Autenticação de Usuário:** O sistema deve permitir que o usuário realize login via e-mail e senha para acessar suas pastas, tags e links salvos.
+**RF09 — Autenticação de Usuário:** O sistema deve permitir que o usuário realize login via e-mail e senha para acessar suas pastas, tags e links salvos.
 
 ---
 
