@@ -36,23 +36,27 @@ Dessa forma, espera-se melhorar a organização, produtividade e eficiência no 
 
 **RF07 — Geração de QR Code:** O sistema deverá permitir ao usuário gerar um QR Code correspondente a uma URL armazenada ou encurtada.
 
+**RF08 - Cadastro de Usuário:** O sistema deve permitir que novos usuários se cadastrem informando nome, e-mail e senha.
+
+**RF09 - Autenticação de Usuário:** O sistema deve permitir que o usuário realize login via e-mail e senha para acessar suas pastas, tags e links salvos.
+
 ---
 
 ## Requisitos não Funcionais
 
-**RNF01 —**  O sistema deve suportar(inicialmente) 10 milhões de URLs geradas por dia.
+**RNF01 —**  O sistema deve suportar (inicialmente) 10 milhões de URLs geradas por dia.
 
-**RNF02 —** O tamanho da URL encurtada deve ser o mais curto possível.
+**RNF02 —**  As URLs encurtadas geradas pelo sistema devem possuir um código identificador único composto por exatamente 7 caracteres alfanuméricos (base62).
 
 **RNF03 —**  Somente número de (0-9) e caracteres (a-z, A-Z) são permitidos na URL.
 
-**RNF04 —**  Para cada uma operação de gravação no banco de dados, haverão 10 operações de leitura.
+**RNF04 —** O banco de dados deve ser otimizado para a proporção estimada de 10 operações de leitura para cada 1 operação de escrita.
 
 **RNF05 —**  O comprimento médio das URLs armazenadas é de 100 bytes.
 
 **RNF06 —**  URLs devem ser armazenadas por um período mínimo de 5 anos.
 
-**RNF07 —**  O sistema deve operar em modo de alta disponibilidade(24/7).
+**RNF07 —**  O sistema deve operar em modo de alta disponibilidade (24/7).
 
 **RNF08 —**  O sistema deve ser uma aplicação web.
 
