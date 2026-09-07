@@ -1,8 +1,6 @@
-## Tema do Sistema: Gerenciador/Encurtador de URL
-
 #### Vídeo de Apresentação: *[Entrega 1: Tema, descrição e requisitos técnicos](https://youtu.be/SE1fN_wbryQ)*
 
----
+## Tema do Sistema: Gerenciador/Encurtador de URL
 
 ## Descrição: 
 
