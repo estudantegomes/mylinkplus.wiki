@@ -6,5 +6,5 @@
 
 1. [Descrição do Projeto](https://github.com/estudantegomes/mylinkplus/wiki/1-%E2%80%90-Descri%C3%A7%C3%A3o-do-Projeto)  
 2. [Mantenedores](https://github.com/estudantegomes/mylinkplus/wiki/2-%E2%80%90-Mantenedores)  
-3. [Diagramas de Atividades]()
+3. [Diagramas de Atividades](https://github.com/estudantegomes/mylinkplus/wiki/3-%E2%80%90-Diagramas-de-Atividades)
 4. [Banco de Dados]()
