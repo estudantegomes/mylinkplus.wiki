@@ -1,5 +1,5 @@
 #### Vídeo de Apresentação: *[Entrega 3: Modelagem do Bando de Dados](https://youtu.be/0ZLABZjNPxo)*
----
+
 ## Visão Geral
 
 Este projeto utiliza dois bancos de dados com propósitos distintos e complementares: **PostgreSQL** para dados relacionais e **Cassandra** para dados de alta escala.
