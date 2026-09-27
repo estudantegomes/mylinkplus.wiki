@@ -36,7 +36,7 @@ Banco:         PostgreSQL
 - **FA01 — Dados inválidos:** se os dados não passarem na validação, o sistema exibe mensagem de erro e retorna ao formulário
 - **FA02 — Usuário já cadastrado:** se o banco retornar que o e-mail já está registrado, o sistema exibe mensagem de erro e retorna ao formulário
 
-![Diagrama de Atividade — Cadastro de Usuário] <img width="1615" height="600" alt="image" src="https://github.com/user-attachments/assets/a38bc73a-b1df-46b1-a685-4c4303e2928c" />
+<img width="1615" height="600" alt="image" src="https://github.com/user-attachments/assets/a38bc73a-b1df-46b1-a685-4c4303e2928c" />
 
 
 ---
@@ -62,7 +62,7 @@ Banco:         Cassandra
 - **FA01 — URL inválida:** se o formato da URL não for válido, o sistema exibe mensagem de erro e retorna ao formulário
 - **FA02 — URL já registrada:** se a URL já existir no banco, o sistema exibe mensagem de erro e retorna ao formulário
 
-![Diagrama de Atividade — Registro de URL]<img width="1615" height="650" alt="image" src="https://github.com/user-attachments/assets/632a971d-cac3-40b9-af7f-92eef3f11066" />
+<img width="1615" height="650" alt="image" src="https://github.com/user-attachments/assets/632a971d-cac3-40b9-af7f-92eef3f11066" />
 
 ---
 
@@ -84,7 +84,7 @@ Banco:         Cassandra
 
 - **FA01 — URL curta já existe:** o sistema recupera a URL curta existente e a exibe diretamente, sem gerar um novo shortcode
 
-![Diagrama de Atividade — Geração de URL Curta]<img width="1615" height="600" alt="image" src="https://github.com/user-attachments/assets/f0c513bf-21e9-414c-901e-5c31828a33a4" />
+<img width="1615" height="600" alt="image" src="https://github.com/user-attachments/assets/f0c513bf-21e9-414c-901e-5c31828a33a4" />
 
 ---
 
@@ -101,7 +101,7 @@ Pós-condição:  QR code gerado e exibido ao usuário
 
 > Este fluxo não possui desvios condicionais — a geração é sempre executada ao ser acionada, desde que a URL de origem seja válida e o usuário esteja autenticado.
 
-![Diagrama de Atividade — Geração de QR Code]<img width="1615" height="400" alt="image" src="https://github.com/user-attachments/assets/d6df6c67-9a98-4ec8-aca0-78ea6927d39e" />
+![Diagrama de Atividade — Geração de QR Code](<img width="1615" height="400" alt="image" src="https://github.com/user-attachments/assets/d6df6c67-9a98-4ec8-aca0-78ea6927d39e" />)
 
 ## Navegação
 
