@@ -101,7 +101,7 @@ Pós-condição:  QR code gerado e exibido ao usuário
 
 > Este fluxo não possui desvios condicionais — a geração é sempre executada ao ser acionada, desde que a URL de origem seja válida e o usuário esteja autenticado.
 
-![Diagrama de Atividade — Geração de QR Code](<img width="1615" height="400" alt="image" src="https://github.com/user-attachments/assets/d6df6c67-9a98-4ec8-aca0-78ea6927d39e" />)
+<img width="1615" height="400" alt="image" src="https://github.com/user-attachments/assets/d6df6c67-9a98-4ec8-aca0-78ea6927d39e" />
 
 ## Navegação
 
