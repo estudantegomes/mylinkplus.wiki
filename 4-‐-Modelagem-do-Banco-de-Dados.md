@@ -1,4 +1,4 @@
-#### Vídeo de Apresentação: *[Entrega 3: Modelagem do Bando de Dados](https://youtu.be/0ZLABZjNPxo)*
+#### Vídeo de Apresentação: *[Entrega 3: Modelagem do Banco de Dados](https://youtu.be/0ZLABZjNPxo)*
 
 ## Visão Geral
 
