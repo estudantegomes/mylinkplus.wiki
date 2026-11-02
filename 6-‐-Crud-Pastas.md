@@ -40,6 +40,16 @@ Senha
 ```
 Admin@123 
 ```
+---
+
+## Referências bibliográficas 
+
+- DEWAILLY, Ludovic. Building a RESTful Web Service with Spring. Packt Publishing, 2015. Capítulo 5.
+- FOWLER, Martin. Patterns of Enterprise Application Architecture. Addison-Wesley, 2002. Capítulo 14.
+- MICROSOFT PATTERNS & PRACTICES. Microsoft Application Architecture Guide. 2. ed. Microsoft Press, 2009. Capítulos 6 e 11; apêndice G.
+- DROUYER, Sébastien. FuelPHP Application Development Blueprints. Packt Publishing, 2015. Capítulo 1.
+- RICHARDSON, Leonard; RUBY, Sam. RESTful Web Services. O’Reilly Media, 2007. Capítulo 4.
+- BEAULIEU, Alan. Learning SQL. 3. ed. O’Reilly Media, 2020. Capítulos 1–3.
 
 ## Navegação
 
