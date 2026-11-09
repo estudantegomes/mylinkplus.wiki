@@ -1,4 +1,4 @@
-#### Vídeo de Apresentação: *[Entrega 4.3: Galeria de Imagens (1xN)](https://drive.google.com/file/d/17tzxKHgGaZ_Gnz2iIwkWgSXUj9pLwvK8/view?usp=sharing)*
+#### Vídeo de Apresentação: *[Entrega 4.3: Galeria de Imagens (1xN)](https://youtu.be/b71Vk-bXE_4)*
 
 - Branch: `feat/galeria-fotos-perfil`.
 - PR: **[galeria imagens 1xn](https://github.com/estudantegomes/mylinkplus/pull/8)**.
